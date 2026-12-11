@@ -12,7 +12,7 @@ WIP! :3
   <a href="https://nightcordat25-00.atabook.org/">🎠⋆˙⟡♡ᴀᴛᴀʙᴏᴏᴋ</a>
 
 <p align="center">
-  <a href=" https://kanades-music-carousel.straw.page">‧₊˚♪ 𝄞₊˚⊹​🇸​​🇹​​🇷​​🇼​​🇵​​🇬​​🇪​</a>
+  <a href="https://kanades-music-carousel.straw.page">‧₊˚♪ 𝄞₊˚⊹​🇸​​🇹​​🇷​​🇼​​🇵​​🇬​​🇪​</a>
 </p>
 
 <p align="right">
